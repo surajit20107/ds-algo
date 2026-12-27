@@ -91,6 +91,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | [0633-sum-of-square-numbers](https://github.com/surajit20107/ds-algo/tree/master/0633-sum-of-square-numbers) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/surajit20107/ds-algo/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/surajit20107/ds-algo/tree/master/3658-gcd-of-odd-and-even-sums) |
+| [3894-traffic-signal-color](https://github.com/surajit20107/ds-algo/tree/master/3894-traffic-signal-color) |
 ## Recursion
 |  |
 | ------- |
@@ -146,6 +147,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/surajit20107/ds-algo/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/surajit20107/ds-algo/tree/master/1189-maximum-number-of-balloons) |
 | [2390-removing-stars-from-a-string](https://github.com/surajit20107/ds-algo/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/surajit20107/ds-algo/tree/master/3894-traffic-signal-color) |
 ## Stack
 |  |
 | ------- |
@@ -188,6 +190,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | [0412-fizz-buzz](https://github.com/surajit20107/ds-algo/tree/master/0412-fizz-buzz) |
 | [1929-concatenation-of-array](https://github.com/surajit20107/ds-algo/tree/master/1929-concatenation-of-array) |
 | [2390-removing-stars-from-a-string](https://github.com/surajit20107/ds-algo/tree/master/2390-removing-stars-from-a-string) |
+| [3894-traffic-signal-color](https://github.com/surajit20107/ds-algo/tree/master/3894-traffic-signal-color) |
 ## Bit Manipulation
 |  |
 | ------- |
