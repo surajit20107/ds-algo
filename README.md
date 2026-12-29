@@ -84,6 +84,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/surajit20107/ds-algo/tree/master/0002-add-two-numbers) |
+| [0069-sqrtx](https://github.com/surajit20107/ds-algo/tree/master/0069-sqrtx) |
 | [0189-rotate-array](https://github.com/surajit20107/ds-algo/tree/master/0189-rotate-array) |
 | [0202-happy-number](https://github.com/surajit20107/ds-algo/tree/master/0202-happy-number) |
 | [0204-count-primes](https://github.com/surajit20107/ds-algo/tree/master/0204-count-primes) |
@@ -165,6 +166,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/surajit20107/ds-algo/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/surajit20107/ds-algo/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/surajit20107/ds-algo/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/surajit20107/ds-algo/tree/master/0287-find-the-duplicate-number) |
@@ -274,4 +276,8 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/surajit20107/ds-algo/tree/master/0204-count-primes) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/surajit20107/ds-algo/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
