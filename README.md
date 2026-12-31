@@ -290,6 +290,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 ## Graph Theory
 |  |
 | ------- |
+| [1791-find-center-of-star-graph](https://github.com/surajit20107/ds-algo/tree/master/1791-find-center-of-star-graph) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/surajit20107/ds-algo/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Topological Sort
 |  |
