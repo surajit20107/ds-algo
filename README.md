@@ -48,6 +48,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | [1929-concatenation-of-array](https://github.com/surajit20107/ds-algo/tree/master/1929-concatenation-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/surajit20107/ds-algo/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/surajit20107/ds-algo/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/surajit20107/ds-algo/tree/master/2089-find-target-indices-after-sorting-array) |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/surajit20107/ds-algo/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
 ## Hash Table
 |  |
@@ -135,6 +136,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | [0242-valid-anagram](https://github.com/surajit20107/ds-algo/tree/master/0242-valid-anagram) |
 | [0268-missing-number](https://github.com/surajit20107/ds-algo/tree/master/0268-missing-number) |
 | [0977-squares-of-a-sorted-array](https://github.com/surajit20107/ds-algo/tree/master/0977-squares-of-a-sorted-array) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/surajit20107/ds-algo/tree/master/2089-find-target-indices-after-sorting-array) |
 ## String
 |  |
 | ------- |
@@ -175,6 +177,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | [0268-missing-number](https://github.com/surajit20107/ds-algo/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/surajit20107/ds-algo/tree/master/0287-find-the-duplicate-number) |
 | [0633-sum-of-square-numbers](https://github.com/surajit20107/ds-algo/tree/master/0633-sum-of-square-numbers) |
+| [2089-find-target-indices-after-sorting-array](https://github.com/surajit20107/ds-algo/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Sliding Window
 |  |
 | ------- |
