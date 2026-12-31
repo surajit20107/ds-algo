@@ -1,19 +1,16 @@
 class Solution {
 public:
     int findCenter(vector<vector<int>>& edges) {
-        unordered_map<int, int> mp;
-        int n = edges.size();
-
-        for (int i = 0; i < n; i++) {
-            mp[edges[i][0]]++;
-            mp[edges[i][1]]++;
+        // the center node connected to every other nodes
+        // looks for common value in 1st and 2nd elemnt in array
+        if (edges[0][0] == edges[1][0] || edges[0][0] == edges[1][1]) {
+            return edges[0][0];
         }
-
-        for (auto val : mp) {
-           if (val.second > 1) {
-            return val.first;
-           }
-        }
-        return -1;
+        
+        // if first elements 0th index is not the answer
+        // then must be the 1st one is the answer
+        // because a node must be connected
+        // so if first is not the answer then second one
+        return edges[0][1];
     }
 };
