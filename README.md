@@ -175,6 +175,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | [0069-sqrtx](https://github.com/surajit20107/ds-algo/tree/master/0069-sqrtx) |
 | [0209-minimum-size-subarray-sum](https://github.com/surajit20107/ds-algo/tree/master/0209-minimum-size-subarray-sum) |
 | [0268-missing-number](https://github.com/surajit20107/ds-algo/tree/master/0268-missing-number) |
+| [0278-first-bad-version](https://github.com/surajit20107/ds-algo/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/surajit20107/ds-algo/tree/master/0287-find-the-duplicate-number) |
 | [0633-sum-of-square-numbers](https://github.com/surajit20107/ds-algo/tree/master/0633-sum-of-square-numbers) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/surajit20107/ds-algo/tree/master/2089-find-target-indices-after-sorting-array) |
@@ -303,4 +304,8 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 |  |
 | ------- |
 | [3530-maximum-profit-from-valid-topological-order-in-dag](https://github.com/surajit20107/ds-algo/tree/master/3530-maximum-profit-from-valid-topological-order-in-dag) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/surajit20107/ds-algo/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
