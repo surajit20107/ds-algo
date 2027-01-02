@@ -96,6 +96,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | [0268-missing-number](https://github.com/surajit20107/ds-algo/tree/master/0268-missing-number) |
 | [0412-fizz-buzz](https://github.com/surajit20107/ds-algo/tree/master/0412-fizz-buzz) |
 | [0633-sum-of-square-numbers](https://github.com/surajit20107/ds-algo/tree/master/0633-sum-of-square-numbers) |
+| [0670-maximum-swap](https://github.com/surajit20107/ds-algo/tree/master/0670-maximum-swap) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/surajit20107/ds-algo/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/surajit20107/ds-algo/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3894-traffic-signal-color](https://github.com/surajit20107/ds-algo/tree/master/3894-traffic-signal-color) |
@@ -248,6 +249,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | ------- |
 | [0409-longest-palindrome](https://github.com/surajit20107/ds-algo/tree/master/0409-longest-palindrome) |
 | [0605-can-place-flowers](https://github.com/surajit20107/ds-algo/tree/master/0605-can-place-flowers) |
+| [0670-maximum-swap](https://github.com/surajit20107/ds-algo/tree/master/0670-maximum-swap) |
 ## Sweep Line
 |  |
 | ------- |
