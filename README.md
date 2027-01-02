@@ -72,6 +72,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | [0904-fruit-into-baskets](https://github.com/surajit20107/ds-algo/tree/master/0904-fruit-into-baskets) |
 | [0974-subarray-sums-divisible-by-k](https://github.com/surajit20107/ds-algo/tree/master/0974-subarray-sums-divisible-by-k) |
 | [1189-maximum-number-of-balloons](https://github.com/surajit20107/ds-algo/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/surajit20107/ds-algo/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/surajit20107/ds-algo/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Linked List
 |  |
@@ -154,6 +155,7 @@ LeetCode Profile: [surajit_07](https://leetcode.com/u/surajit_07)
 | [0520-detect-capital](https://github.com/surajit20107/ds-algo/tree/master/0520-detect-capital) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/surajit20107/ds-algo/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1189-maximum-number-of-balloons](https://github.com/surajit20107/ds-algo/tree/master/1189-maximum-number-of-balloons) |
+| [1796-second-largest-digit-in-a-string](https://github.com/surajit20107/ds-algo/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/surajit20107/ds-algo/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2390-removing-stars-from-a-string](https://github.com/surajit20107/ds-algo/tree/master/2390-removing-stars-from-a-string) |
 | [3894-traffic-signal-color](https://github.com/surajit20107/ds-algo/tree/master/3894-traffic-signal-color) |
